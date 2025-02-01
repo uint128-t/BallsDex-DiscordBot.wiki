@@ -1,1 +1,1 @@
-Welcome to the BallsDex-DiscordBot wiki!
+This wiki will be used to add a guide on how to install Ballsdex on Windows natively.
