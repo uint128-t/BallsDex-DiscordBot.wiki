@@ -20,7 +20,7 @@
     - In the psql prompt: create database with `create database ballsdex;` (this name can be changed if you want)
     - Exit with `\q`
 4. Install Git from [https://git-scm.com/downloads](https://git-scm.com/downloads)
-    - todo
+    - Choose the option that says "Git from the command line and also for 3rd-party software".
 5. Clone Repository
     - Open Command Prompt
     - `cd` into where you want to place your bot folder.
